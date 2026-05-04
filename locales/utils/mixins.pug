@@ -1,0 +1,7 @@
+mixin link(user)
+    a(href=`tg://user?id=${user.id}`) #{user.name}
+
+mixin pins(arr)
+    for el in arr
+        |
+        | 📍 #{el}

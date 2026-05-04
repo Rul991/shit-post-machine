@@ -1,0 +1,1 @@
+export type BoyStates = 'default' | 'cool' | 'bad'
